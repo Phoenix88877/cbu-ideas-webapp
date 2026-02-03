@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Фабрика идей</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>💡 Фабрика идей</h2>
+    <p class="hint">Ваши предложения помогают нам стать лучше.</p>
+
+    <form id="ideaForm">
+        <label>Категория</label>
+        <select id="category" required>
+            <option value="">— выберите —</option>
+            <option value="EVP">EVP</option>
+            <option value="SWP">SWP</option>
+            <option value="Бизнес-процессы">Бизнес-процессы</option>
+            <option value="Корпоративная культура">Корпоративная культура</option>
+            <option value="Организационная структура">Организационная структура</option>
+            <option value="Прочее">Прочее</option>
+            <option value="Развитие HR">Развитие HR</option>
+            <option value="Флагман">Флагман</option>
+            <option value="Цифровизация">Цифровизация</option>
+        </select>
+
+        <div class="switch-container">
+            <span>Отправить анонимно</span>
+            <label class="switch">
+                <input type="checkbox" id="isAnonymous" checked>
+                <span class="slider round"></span>
+            </label>
+        </div>
+
+        <div id="personalInfo" style="display: none;">
+            <label>ФИО</label>
+            <input type="text" id="fullname" placeholder="Иван Иванов" />
+
+            <label>Департамент</label>
+            <input type="text" id="department" placeholder="Отдел маркетинга" />
+        </div>
+
+        <label>Заголовок идеи</label>
+        <input type="text" id="title" required placeholder="Краткая суть..." />
+
+        <label>Описание идеи</label>
+        <textarea id="description" rows="5" required placeholder="Опишите ваше предложение подробно..."></textarea>
+
+        <button type="submit" id="submitBtn">Отправить идею</button>
+    </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
